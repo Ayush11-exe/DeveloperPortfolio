@@ -1,6 +1,6 @@
 # Learning Roadmap - Ayush Singh
 
-**University:** UNIVERSITY_NAME | **Batch:** 2026-2030 | **Track:** DevOps
+**University:** KR Mangalam University | **Batch:** 2026-2030 | **Track:** DevOps
 
 ## Semester 1 (current)
 - **Skills learned:** Linux command line, Bash scripting, Git and GitHub, REST APIs, number systems (binary)

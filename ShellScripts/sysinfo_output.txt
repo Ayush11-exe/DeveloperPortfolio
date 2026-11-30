@@ -1,0 +1,21 @@
+==============================================
+ System Report | AYUSH SINGH | Roll No: 2601730230 | Mon Nov 30 07:00:00 UTC 2026
+==============================================
+
+--- CPU ---
+Model : Intel(R) Core(TM) Ultra 5 225U
+Cores : 14
+
+--- Memory ---
+Total: 7.5Gi
+Used : 582Mi
+
+--- Top 3 Processes by CPU ---
+USER PID %CPU% COMMAND
+ayush 2378 16.6% /bin/bash
+root 86 0.0% /usr/lib/systemd/systemd-udevd
+ayush 1674 0.0% -bash
+
+==============================================
+ Report generated successfully.
+==============================================

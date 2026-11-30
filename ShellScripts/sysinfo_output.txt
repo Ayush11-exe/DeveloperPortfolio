@@ -1,5 +1,5 @@
 ==============================================
- System Report | AYUSH SINGH | Roll No: 2601730230 | Mon Nov 30 07:00:00 UTC 2026
+ System Report | AYUSH SINGH | Roll No: 2601730230 | Mon Nov 30 07:12:08 UTC 2026
 ==============================================
 
 --- CPU ---
@@ -8,13 +8,13 @@ Cores : 14
 
 --- Memory ---
 Total: 7.5Gi
-Used : 582Mi
+Used : 599Mi
 
 --- Top 3 Processes by CPU ---
 USER PID %CPU% COMMAND
-ayush 2378 16.6% /bin/bash
+root 2747 2.5% /usr/libexec/wsl-pro-service
 root 86 0.0% /usr/lib/systemd/systemd-udevd
-ayush 1674 0.0% -bash
+ayush 2500 0.0% -bash
 
 ==============================================
  Report generated successfully.

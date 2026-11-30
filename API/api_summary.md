@@ -20,3 +20,7 @@ A REST API lets one program talk to another over the internet using normal web r
 | `joined:.created_at` | takes the account creation date and renames it `joined` |
 
 I also used `jq length` on the posts file, which counts the items in the JSON array (100 posts).
+
+## The exact jq command I ran
+
+    cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
